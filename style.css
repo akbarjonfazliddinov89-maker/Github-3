@@ -1,0 +1,51 @@
+h1{
+    text-align: center;color: white;
+}
+div{
+    background-color: rgb(141, 141, 252);text-align: center;margin: 0 auto;
+}
+h2{
+    color: white;
+}
+body{
+    background-color: blue;
+}
+th,td{
+    text-align: center; color: white;
+}
+th{
+    background-color: orange;
+}
+td{
+    background-color: darkblue;
+}
+table{
+    width: 1500px;
+}
+.div{
+    background-color: darkblue;
+    width: 400px;
+    height: 150px;
+}
+
+
+.box1{
+    width: 200px;
+    background-color: blue;
+}
+
+.h1{
+    font-size: 19px;
+    color: orange;
+}
+
+p{
+    font-size: 10px;
+}
+.box2{
+    width: 200px;
+    background-color: blue;
+}
+h1{
+    font-size: 19px;
+}
